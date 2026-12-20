@@ -1,0 +1,7 @@
+[
+  {"id":"TRAVEL-1","title":"Travel reimbursement submission","text":"Submit travel expenses within 30 calendar days of return. Attach itemized receipts and the trip approval ID.","references":["APPROVAL-1"]},
+  {"id":"APPROVAL-1","title":"Pre-trip approval","text":"International business trips require approval from the department director before booking. Domestic trips require approval from the line manager.","references":[]},
+  {"id":"APPROVAL-2","title":"Purchase approval thresholds","text":"Purchases up to 500 ILS require line manager approval. Purchases above 500 ILS require Finance approval.","references":[]},
+  {"id":"VENDOR-1","title":"Vendor onboarding","text":"A new vendor must be approved by Procurement before the first purchase order. Submit vendor registration details and a business justification.","references":["APPROVAL-2"]},
+  {"id":"EXPENSE-1","title":"Meal expense limits","text":"The meal reimbursement limit is 90 ILS per day. Alcohol is excluded from reimbursement.","references":[]}
+]
